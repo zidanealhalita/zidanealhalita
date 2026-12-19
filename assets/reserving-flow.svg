@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 240" width="1000" height="240" role="img">
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#38BDF8"/></marker>
+<linearGradient id="nb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#12304a"/><stop offset="1" stop-color="#0b2236"/></linearGradient>
+<filter id="gl" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<style>
+.bg{fill:#0F172A;stroke:#1E3A5F;stroke-width:1}
+.node{fill:url(#nb);stroke:#38BDF8;stroke-width:1.5}
+.leaf{fill:#0b2236;stroke:#075985;stroke-width:1.2}
+.t{font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;fill:#E2E8F0;text-anchor:middle;font-weight:600}
+.l{font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:12px;fill:#BAE6FD;text-anchor:middle}
+.lbl{font-family:'Courier New',monospace;font-size:11px;fill:#7DD3FC}
+.flow{fill:none;stroke:#38BDF8;stroke-width:2;stroke-dasharray:6 6;animation:d 1s linear infinite}
+.thin{fill:none;stroke:#0284C7;stroke-width:1.5;stroke-dasharray:4 5;animation:d 1.4s linear infinite}
+@keyframes d{to{stroke-dashoffset:-11}}
+</style>
+<rect class="bg" x="0.5" y="0.5" width="999" height="239" rx="14"/>
+<rect class="node" x="41" y="40" width="150" height="70" rx="10"/><text class="t" x="116.0" y="79.5">Claim Data</text>
+<rect class="node" x="233" y="40" width="150" height="70" rx="10"/><text class="t" x="308.0" y="71.0">Run-off</text><text class="t" x="308.0" y="88.0">Triangle</text>
+<rect class="node" x="425" y="40" width="150" height="70" rx="10"/><text class="t" x="500.0" y="71.0">Chain-Ladder</text><text class="t" x="500.0" y="88.0">Development Factors</text>
+<rect class="node" x="617" y="40" width="150" height="70" rx="10"/><text class="t" x="692.0" y="71.0">IBNR</text><text class="t" x="692.0" y="88.0">Reserve</text>
+<rect class="node" x="809" y="40" width="150" height="70" rx="10"/><text class="t" x="884.0" y="71.0">Power BI</text><text class="t" x="884.0" y="88.0">Dashboard</text>
+<path class="flow" d="M191,75 L230,75" marker-end="url(#ar)"/>
+<path class="flow" d="M383,75 L422,75" marker-end="url(#ar)"/>
+<path class="flow" d="M575,75 L614,75" marker-end="url(#ar)"/>
+<path class="flow" d="M767,75 L806,75" marker-end="url(#ar)"/>
+<rect class="node" x="425" y="150" width="150" height="60" rx="10"/><text class="t" x="500.0" y="176.0">Bühlmann</text><text class="t" x="500.0" y="193.0">Credibility</text>
+<path class="flow" d="M308,110 L308,180 L422,180" marker-end="url(#ar)"/>
+<path class="flow" d="M575,180 L884,180 L884,113" marker-end="url(#ar)"/>
+</svg>

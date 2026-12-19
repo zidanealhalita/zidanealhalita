@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 240" width="1000" height="240" role="img">
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#38BDF8"/></marker>
+<linearGradient id="nb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#12304a"/><stop offset="1" stop-color="#0b2236"/></linearGradient>
+<filter id="gl" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<style>
+.bg{fill:#0F172A;stroke:#1E3A5F;stroke-width:1}
+.node{fill:url(#nb);stroke:#38BDF8;stroke-width:1.5}
+.leaf{fill:#0b2236;stroke:#075985;stroke-width:1.2}
+.t{font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;fill:#E2E8F0;text-anchor:middle;font-weight:600}
+.l{font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:12px;fill:#BAE6FD;text-anchor:middle}
+.lbl{font-family:'Courier New',monospace;font-size:11px;fill:#7DD3FC}
+.flow{fill:none;stroke:#38BDF8;stroke-width:2;stroke-dasharray:6 6;animation:d 1s linear infinite}
+.thin{fill:none;stroke:#0284C7;stroke-width:1.5;stroke-dasharray:4 5;animation:d 1.4s linear infinite}
+@keyframes d{to{stroke-dashoffset:-11}}
+</style>
+<rect class="bg" x="0.5" y="0.5" width="999" height="239" rx="14"/>
+<rect class="node" x="20" y="50" width="130" height="70" rx="10"/><text class="t" x="85.0" y="81.0">Transaction Data</text><text class="t" x="85.0" y="98.0">10,000+ records</text>
+<rect class="node" x="186" y="50" width="130" height="70" rx="10"/><text class="t" x="251.0" y="81.0">Feature</text><text class="t" x="251.0" y="98.0">Engineering</text>
+<rect class="node" x="352" y="50" width="130" height="70" rx="10"/><text class="t" x="417.0" y="81.0">Isolation Forest</text><text class="t" x="417.0" y="98.0">Anomaly Scoring</text>
+<rect class="node" x="518" y="50" width="130" height="70" rx="10"/><text class="t" x="583.0" y="89.5">Alert Queue</text>
+<rect class="node" x="684" y="50" width="130" height="70" rx="10"/><text class="t" x="749.0" y="81.0">LLM Investigation</text><text class="t" x="749.0" y="98.0">Agent</text>
+<rect class="node" x="850" y="50" width="130" height="70" rx="10"/><text class="t" x="915.0" y="81.0">Streamlit</text><text class="t" x="915.0" y="98.0">Dashboard</text>
+<path class="flow" d="M150,85 L183,85" marker-end="url(#ar)"/>
+<path class="flow" d="M316,85 L349,85" marker-end="url(#ar)"/>
+<path class="flow" d="M482,85 L515,85" marker-end="url(#ar)"/>
+<path class="flow" d="M648,85 L681,85" marker-end="url(#ar)"/>
+<path class="flow" d="M814,85 L847,85" marker-end="url(#ar)"/>
+<rect class="leaf" x="352" y="160" width="130" height="50" rx="10"/><text class="t" x="417.0" y="189.5">Archive</text>
+<path class="flow" d="M417,120 L417,157" marker-end="url(#ar)"/>
+<text class="lbl" x="427" y="145">normal</text><text class="lbl" x="488" y="78" text-anchor="middle"></text></svg>

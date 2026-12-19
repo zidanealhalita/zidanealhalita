@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" width="1000" height="400" role="img">
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#38BDF8"/></marker>
+<linearGradient id="nb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#12304a"/><stop offset="1" stop-color="#0b2236"/></linearGradient>
+<filter id="gl" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<style>
+.bg{fill:#0F172A;stroke:#1E3A5F;stroke-width:1}
+.node{fill:url(#nb);stroke:#38BDF8;stroke-width:1.5}
+.leaf{fill:#0b2236;stroke:#075985;stroke-width:1.2}
+.t{font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;fill:#E2E8F0;text-anchor:middle;font-weight:600}
+.l{font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:12px;fill:#BAE6FD;text-anchor:middle}
+.lbl{font-family:'Courier New',monospace;font-size:11px;fill:#7DD3FC}
+.flow{fill:none;stroke:#38BDF8;stroke-width:2;stroke-dasharray:6 6;animation:d 1s linear infinite}
+.thin{fill:none;stroke:#0284C7;stroke-width:1.5;stroke-dasharray:4 5;animation:d 1.4s linear infinite}
+@keyframes d{to{stroke-dashoffset:-11}}
+</style>
+<rect class="bg" x="0.5" y="0.5" width="999" height="399" rx="14"/>
+<path class="flow" d="M455,180 Q390.0,90 325,90"/>
+<path class="thin" d="M175,90 C160,90 165,50 150,50"/>
+<rect class="leaf" x="10" y="36" width="140" height="28" rx="14"/><text class="l" x="80" y="54">Hull-White-ARIMA</text>
+<path class="thin" d="M175,90 C160,90 165,90 150,90"/>
+<rect class="leaf" x="10" y="76" width="140" height="28" rx="14"/><text class="l" x="80" y="94">CIR#-GARCH</text>
+<path class="thin" d="M175,90 C160,90 165,130 150,130"/>
+<rect class="leaf" x="10" y="116" width="140" height="28" rx="14"/><text class="l" x="80" y="134">Stochastic Calculus</text>
+<rect class="node" x="175" y="70" width="150" height="40" rx="10"/><text class="t" x="250.0" y="94.5">Quant Finance</text>
+<path class="flow" d="M455,220 Q390.0,310 325,310"/>
+<path class="thin" d="M175,310 C160,310 165,270 150,270"/>
+<rect class="leaf" x="10" y="256" width="140" height="28" rx="14"/><text class="l" x="80" y="274">Chain-Ladder</text>
+<path class="thin" d="M175,310 C160,310 165,310 150,310"/>
+<rect class="leaf" x="10" y="296" width="140" height="28" rx="14"/><text class="l" x="80" y="314">GLM</text>
+<path class="thin" d="M175,310 C160,310 165,350 150,350"/>
+<rect class="leaf" x="10" y="336" width="140" height="28" rx="14"/><text class="l" x="80" y="354">IBNR Reserving</text>
+<rect class="node" x="175" y="290" width="150" height="40" rx="10"/><text class="t" x="250.0" y="314.5">Actuarial</text>
+<path class="flow" d="M545,180 Q610.0,90 675,90"/>
+<path class="thin" d="M825,90 C840,90 835,50 850,50"/>
+<rect class="leaf" x="850" y="36" width="140" height="28" rx="14"/><text class="l" x="920" y="54">AML</text>
+<path class="thin" d="M825,90 C840,90 835,90 850,90"/>
+<rect class="leaf" x="850" y="76" width="140" height="28" rx="14"/><text class="l" x="920" y="94">Isolation Forest</text>
+<path class="thin" d="M825,90 C840,90 835,130 850,130"/>
+<rect class="leaf" x="850" y="116" width="140" height="28" rx="14"/><text class="l" x="920" y="134">LLM Agent</text>
+<rect class="node" x="675" y="70" width="150" height="40" rx="10"/><text class="t" x="750.0" y="94.5">Financial Crime</text>
+<path class="flow" d="M545,220 Q610.0,310 675,310"/>
+<path class="thin" d="M825,310 C840,310 835,270 850,270"/>
+<rect class="leaf" x="850" y="256" width="140" height="28" rx="14"/><text class="l" x="920" y="274">Scoring</text>
+<path class="thin" d="M825,310 C840,310 835,310 850,310"/>
+<rect class="leaf" x="850" y="296" width="140" height="28" rx="14"/><text class="l" x="920" y="314">Kol-1 to Kol-5</text>
+<path class="thin" d="M825,310 C840,310 835,350 850,350"/>
+<rect class="leaf" x="850" y="336" width="140" height="28" rx="14"/><text class="l" x="920" y="354">NPL Monitoring</text>
+<rect class="node" x="675" y="290" width="150" height="40" rx="10"/><text class="t" x="750.0" y="314.5">Credit Risk</text>
+<circle cx="500" cy="200" r="50" fill="#0284C7" opacity="0.35" filter="url(#gl)"><animate attributeName="r" values="46;56;46" dur="3s" repeatCount="indefinite"/></circle><circle cx="500" cy="200" r="44" class="node"/><text class="t" x="500" y="205" style="font-size:16px;fill:#38BDF8">Zidane</text>
+</svg>
